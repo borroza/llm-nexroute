@@ -1,0 +1,25 @@
+[project]
+name = "llm-nexroute"
+version = "0.1"
+description = "LLM plugin for the chat models served by NexRoute, an OpenAI-compatible API gateway"
+readme = "README.md"
+authors = [{name = "borroza"}]
+license = "Apache-2.0"
+requires-python = ">=3.10"
+classifiers = []
+dependencies = ["llm>=0.24"]
+
+[project.urls]
+Homepage = "https://github.com/borroza/llm-nexroute"
+Issues = "https://github.com/borroza/llm-nexroute/issues"
+Source = "https://github.com/borroza/llm-nexroute"
+
+[project.entry-points.llm]
+nexroute = "llm_nexroute"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project.optional-dependencies]
+test = ["pytest"]
