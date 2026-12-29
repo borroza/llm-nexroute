@@ -5,13 +5,11 @@ an OpenAI-compatible API gateway.
 
 ## Installation
 
-Once the package is on PyPI:
-
 ```bash
 llm install llm-nexroute
 ```
 
-Until then, from GitHub:
+From GitHub, for the development version:
 
 ```bash
 llm install git+https://github.com/borroza/llm-nexroute
